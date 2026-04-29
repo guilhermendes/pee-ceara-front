@@ -1,0 +1,81 @@
+<app-modal [visible]="isVisible" [content]="shell()" (closeRequested)="close()">
+  @if (listModal; as listModalData) {
+      <ul class="stacked-list">
+        @for (item of listModalData.itens; track item) {
+          <li>{{ item }}</li>
+        }
+      </ul>
+  }
+
+  @if (groupedTableModal; as groupedTableModalData) {
+      <div class="data-table-wrap">
+        <table class="data-table data-table--modal">
+          <caption>{{ groupedTableModalData.caption }}</caption>
+          <thead>
+            <tr>
+              @for (column of groupedTableModalData.columns; track column) {
+                <th scope="col">{{ column }}</th>
+              }
+            </tr>
+          </thead>
+          <tbody>
+            @for (row of groupedTableModalData.rows; track $index) {
+              <tr>
+                @if (row.instituicoes) {
+                  <td class="data-table-cell--id" [attr.rowspan]="row.instituicoesRowspan ?? null">
+                    {{ row.subcomissao }}
+                  </td>
+                }
+                <td class="data-table-cell--topic">{{ row.tematica }}</td>
+                <td class="data-table-cell--objective">{{ row.objetivo }}</td>
+                @if (row.instituicoes) {
+                  <td
+                    class="data-table-cell--institutions"
+                    [attr.rowspan]="row.instituicoesRowspan ?? null"
+                  >
+                    <ul>
+                      @for (instituicao of row.instituicoes; track instituicao) {
+                        <li>{{ instituicao }}</li>
+                      }
+                    </ul>
+                  </td>
+                }
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+
+      @if (groupedTableModalData.note) {
+        <p class="table-note">{{ groupedTableModalData.note }}</p>
+      }
+  }
+
+  @if (simpleTableModal; as simpleTableModalData) {
+      <div class="data-table-wrap">
+        <table class="data-table data-table--modal">
+          <caption>{{ simpleTableModalData.caption }}</caption>
+          <thead>
+            <tr>
+              @for (column of simpleTableModalData.columns; track column) {
+                <th scope="col">{{ column }}</th>
+              }
+            </tr>
+          </thead>
+          <tbody>
+            @for (row of simpleTableModalData.rows; track $index) {
+              <tr>
+                @for (cell of row; track $index) {
+                  <td>{{ cell }}</td>
+                }
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+
+      @if (simpleTableModalData.note) {
+        <p class="table-note">{{ simpleTableModalData.note }}</p>
+      }
+  }
+</app-modal>

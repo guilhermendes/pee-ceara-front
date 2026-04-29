@@ -1,0 +1,114 @@
+<app-page-hero titulo="1ª Etapa" descricao="Estabelecimento de mecanismo de coordenação e participação social.">
+</app-page-hero>
+
+<app-breadcrumb [items]="breadcrumbData"></app-breadcrumb>
+
+<section class="info-container">
+  <div class="container">
+    <section class="info-secao info-secao--flow" aria-labelledby="etapa-1-fluxo">
+      <h2 id="etapa-1-fluxo">Fluxo</h2>
+      <p>Coordenação e participação social.</p>
+
+      <div class="flow-card-grid">
+        <div class="flow-card-stack">
+          <article class="card card--flow card--primary card--success">
+            <div class="card__header">
+              <span class="card__eyebrow">Ação principal</span>
+            </div>
+            <div class="card__content card__content--centered">
+              <h3>Instituir Comissão Gestora</h3>
+            </div>
+          </article>
+
+          <article class="card card--flow card--secondary">
+            <div class="card__content">
+              <span class="card__eyebrow">Desdobramento</span>
+              <h3>Definir equipe técnica</h3>
+            </div>
+          </article>
+        </div>
+
+        <div class="flow-card-stack">
+          <article class="card card--flow card--primary card--warning">
+            <div class="card__header">
+              <span class="card__eyebrow">Ação principal</span>
+            </div>
+            <div class="card__content card__content--centered">
+              <h3>Promover amplo debate</h3>
+            </div>
+          </article>
+
+          <article class="card card--flow card--secondary">
+            <div class="card__content">
+              <span class="card__eyebrow">Desdobramento</span>
+              <h3>Elaborar cronograma</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-secao" aria-labelledby="etapa-1-resultados">
+      <h2 id="etapa-1-resultados">Resultados</h2>
+      <p>A qualidade de um Plano Decenal de Educação, ou seja, do Plano Estadual de Educação do Ceará está diretamente
+        associada à sua elaboração. Nesse sentido, devem ser consideradas as dimensões a seguir.</p>
+
+      <div class="destaques-grid destaques-grid--flow etapa-resultados-grid">
+        @for (card of resultadoCards; track $index) {
+        @if (card.type === 'modal') {
+        <button type="button" class="card card-textual card-resultado" aria-haspopup="dialog"
+          (click)="openModal(card.id)">
+          <span class="card-conteudo">
+            <span class="card-titulo-icone">
+              <span class="material-symbols-outlined card-titulo-simbolo" aria-hidden="true">{{ card.icon
+                }}</span>
+              <span>
+                @for (line of card.titleLines; track line; let last = $last) {
+                <span>{{ line }}</span>
+                @if (!last) {
+                <br>
+                }
+                }
+              </span>
+            </span>
+            <span class="card-footer">
+              <span class="card-cta">{{ card.ctaLabel }}<span class="material-symbols-outlined card-cta-icone"
+                  aria-hidden="true" role="presentation">
+                </span>
+              </span>
+            </span>
+          </span>
+        </button>
+        }
+
+        @if (card.type === 'link') {
+        <a [href]="card.href" class="card card-textual card-resultado">
+          <span class="card-conteudo">
+            <span class="card-titulo-icone">
+              <span class="material-symbols-outlined card-titulo-simbolo" aria-hidden="true">{{ card.icon
+                }}</span>
+              <span>
+                @for (line of card.titleLines; track line; let last = $last) {
+                <span>{{ line }}</span>
+                @if (!last) {
+                <br>
+                }
+                }
+              </span>
+            </span>
+            <span class="card-footer">
+              <span class="card-cta">{{ card.ctaLabel }}<span class="material-symbols-outlined card-cta-icone"
+                  aria-hidden="true">arrow_forward</span></span>
+            </span>
+          </span>
+        </a>
+        }
+        }
+      </div>
+    </section>
+  </div>
+</section>
+
+@if (activeModal; as modal) {
+<app-etapa-1-resultado-modal [modal]="modal" (closeRequested)="closeModal()" />
+}

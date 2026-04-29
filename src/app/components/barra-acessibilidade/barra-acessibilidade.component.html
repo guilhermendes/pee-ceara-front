@@ -1,0 +1,41 @@
+<div class="barra-acessibilidade">
+  <div class="barra-acessibilidade__container">
+    <div class="barra-acessibilidade__controles" role="toolbar" aria-label="Controles de acessibilidade">
+      <button
+        type="button"
+        class="barra-acessibilidade__botao"
+        aria-label="Diminuir tamanho da fonte"
+        [attr.aria-pressed]="currentFontLabel() === 'small'"
+        (click)="setFontSize('small')">
+        A-
+      </button>
+
+      <button
+        type="button"
+        class="barra-acessibilidade__botao"
+        aria-label="Definir tamanho padrão da fonte"
+        [attr.aria-pressed]="currentFontLabel() === 'default'"
+        (click)="setFontSize('default')">
+        A
+      </button>
+
+      <button
+        type="button"
+        class="barra-acessibilidade__botao"
+        aria-label="Aumentar tamanho da fonte"
+        [attr.aria-pressed]="currentFontLabel() === 'large'"
+        (click)="setFontSize('large')">
+        A+
+      </button>
+
+      <button
+        type="button"
+        class="barra-acessibilidade__botao barra-acessibilidade__botao--contraste"
+        aria-label="Alternar alto contraste"
+        [attr.aria-pressed]="isHighContrast()"
+        (click)="toggleContrast()">
+        <span class="material-symbols-outlined" aria-hidden="true">contrast</span>
+      </button>
+    </div>
+  </div>
+</div>

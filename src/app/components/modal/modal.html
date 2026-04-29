@@ -1,0 +1,82 @@
+@if (visible) {
+  <div class="app-modal" (click)="onOverlayClick()">
+    <section
+      class="app-modal__panel"
+      [class]="panelSizeClass()"
+      role="dialog"
+      aria-modal="true"
+      [attr.aria-labelledby]="titleId()"
+      [attr.aria-describedby]="descriptionId()"
+      (click)="$event.stopPropagation()"
+    >
+      <header class="app-modal__header">
+        <div class="app-modal__header-copy">
+          <h2 class="app-modal__title" [id]="titleId()">{{ content.title }}</h2>
+
+          @if (content.description; as description) {
+            <p class="app-modal__description" [id]="descriptionId()">{{ description }}</p>
+          }
+        </div>
+
+        <button
+          type="button"
+          class="app-modal__close"
+          [attr.aria-label]="content.closeLabel ?? 'Fechar modal'"
+          (click)="requestClose()"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="app-modal__body" [class.app-modal__body--media]="isMediaContent()">
+        @switch (content.kind) {
+          @case ('text') {
+            <div class="app-modal__text">
+              @if (textContent(); as textContent) {
+                @for (paragraph of textContent.paragraphs; track paragraph) {
+                  <p>{{ paragraph }}</p>
+                }
+              }
+            </div>
+          }
+
+          @case ('youtube') {
+            <div class="app-modal__media-frame">
+              <iframe
+                class="app-modal__iframe"
+                [src]="safeResourceUrl()"
+                [title]="content.title"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+          }
+
+          @case ('pdf') {
+            <div class="app-modal__media-frame app-modal__media-frame--document">
+              <object
+                class="app-modal__document"
+                [data]="safeResourceUrl()"
+                type="application/pdf"
+                [attr.aria-label]="content.title"
+              >
+                <p class="app-modal__fallback">
+                  Seu navegador não suporta visualização embutida.
+                  <a [href]="externalUrl()" target="_blank" rel="noopener noreferrer">Abrir PDF</a>
+                </p>
+              </object>
+            </div>
+          }
+
+          @case ('custom') {
+            <div class="app-modal__custom-content">
+              <ng-content />
+            </div>
+          }
+        }
+      </div>
+    </section>
+  </div>
+}

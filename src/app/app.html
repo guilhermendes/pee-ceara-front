@@ -1,0 +1,85 @@
+<header>
+  <div class="header-container">
+    <div class="header-top">
+      <div class="header-logos">
+        <div class="logo-container">
+          <img src="assets/img/logo-pee-verde-laranja.PNG" alt="Logo PEE - Plano Estadual de Educação" />
+        </div>
+        <div class="logo-ceara">
+          <img src="assets/img/logo-gov.png" alt="Logo Governo Ceará">
+        </div>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" #menuToggle aria-label="Abrir menu" [class.active]="isMenuOpen"
+        (click)="toggleMenu($event)">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+
+
+    <nav class="menu-principal" id="menuPrincipal" #menuPrincipal [class.active]="isMenuOpen">
+      <a routerLink="/" (click)="closeMenu()">Início</a>
+      <a routerLink="/fique-por-dentro" (click)="closeMenu()">Fique por dentro</a>
+      <a routerLink="/relatorio" (click)="closeMenu()">Relatórios</a>
+      <a routerLink="/diagnostico" (click)="closeMenu()">Diagnóstico</a>
+      <a routerLink="/arquivos" (click)="closeMenu()">Arquivos</a>
+      <a routerLink="/live" (click)="closeMenu()">Lives</a>
+      <a routerLink="/opiniao" (click)="closeMenu()" class="btn-acao menu-opiniao-link" (click)="closeMenu()">
+        <span class="material-symbols-outlined btn-icone" aria-hidden="true">comment</span>
+        Deixe sua opinião
+      </a>
+    </nav>
+
+    <div class="header-acoes">
+      <app-barra-acessibilidade></app-barra-acessibilidade>
+
+      <button routerLink="/opiniao" type="button" class="btn-acao btn-header-acao">
+        <span class="material-symbols-outlined btn-icone-comment" aria-hidden="true" role="presentation">
+        </span>
+        Deixe sua opinião</button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo-principal" tabindex="-1">
+  <router-outlet></router-outlet>
+</main>
+<app-vlibras></app-vlibras>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-brand">
+      <div class="footer-eyebrow">Plano Estadual de Educação</div>
+      <div class="footer-logo">PEE Ceará 2026 - 2036</div>
+      <p class="footer-descricao">
+        Acompanhe as frentes do plano, consulte materiais e navegue pelas áreas
+        principais do portal.
+      </p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Rodapé">
+      <a routerLink="/fique-por-dentro">Fique por dentro</a>
+      <a routerLink="/relatorio">Relatórios</a>
+      <a routerLink="/diagnostico">Diagnóstico</a>
+      <a routerLink="/arquivos">Arquivos</a>
+      <a routerLink="/lives">Lives</a>
+    </nav>
+
+    <div class="footer-acoes">
+      <button routerLink="/faq" type="button" class="btn-acao-secundaria">
+        <span class="material-symbols-outlined btn-icone-contact-support" aria-hidden="true" role="presentation">
+        </span>
+        FAQs
+      </button>
+
+      <button routerLink="/opiniao" type="button" class="btn-acao">
+        <span class="material-symbols-outlined btn-icone-comment" aria-hidden="true" role="presentation">
+        </span>
+        Deixe sua opinião
+      </button>
+    </div>
+  </div>
+</footer>

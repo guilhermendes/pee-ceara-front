@@ -1,0 +1,4 @@
+include:
+  - project: 'devops/modelos-ci'
+    file: '/.gitlab-ci.yml'
+    ref: v1.0.3

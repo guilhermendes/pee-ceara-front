@@ -1,0 +1,58 @@
+@if (actionType() === 'button') {
+<button type="button" [class]="'card card-button ' + className()" [style.min-height]="minHeight() || null"
+  [id]="classId()" (click)="onCardClick()">
+
+  <span class="card-media">
+    <img [src]="fullImgPath()" [alt]="titulo()">
+
+    <span class="material-symbols-outlined card-icone" aria-hidden="true" vlb-ignore="true">
+      {{ iconeMaterial() }}
+    </span>
+  </span>
+
+  <span class="card-conteudo">
+    @if (etapa()) {
+    <span class="etapa-label">{{ etapa() }}</span>
+    }
+    <strong class="card-title">{{ titulo() }}</strong>
+    <span class="card-description">{{ descricao() }}</span>
+
+    <span class="card-footer">
+      <span class="card-cta-link">
+        {{ nomeBotao() }}
+        <span class="material-symbols-outlined card-cta-icone" aria-hidden="true" vw-invisible></span>
+      </span>
+    </span>
+  </span>
+</button>
+
+} @else {
+<a [routerLink]="link()" [class]="'card ' + className()" [style.min-height]="minHeight() || null" [id]="classId()">
+
+  <span class="card-media">
+    <img [src]="fullImgPath()" [alt]="titulo()">
+    <span class="material-symbols-outlined card-icone" aria-hidden="true" vlb-ignore="true" aria-hidden="true">
+      {{ iconeMaterial() }}
+    </span>
+  </span>
+
+  <div class="card-conteudo">
+    @if (etapa()) {
+    <span class="etapa-label">{{ etapa() }}</span>
+    }
+    <h3 class="card-title">{{ titulo() }}</h3>
+    <p class="card-description">{{ descricao() }}</p>
+
+    <span class="card-footer">
+      <span class="card-cta-link" role="link" aria-label="Seguir para próxima página">
+
+        {{ nomeBotao() }}
+
+        <span class="material-symbols-outlined card-cta-icone" aria-hidden="true" role="presentation">
+        </span>
+
+      </span>
+    </span>
+  </div>
+</a>
+}

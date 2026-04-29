@@ -1,0 +1,100 @@
+:root {
+  /* Brand */
+  --color-brand-green: #20583b;
+  --color-brand-green-strong: #19432d;
+  --color-brand-green-soft: #2d6a4a;
+  --color-brand-orange: #f48c36;
+  --color-brand-orange-strong: #da792b;
+
+  /* Surfaces */
+  --color-bg-page: #f8f9fa;
+  --color-bg-base: #ffffff;
+  --color-bg-muted: #e9eee8;
+  --color-bg-subtle: #eef4f0;
+  --color-bg-overlay: rgba(255, 255, 255, 0.06);
+  --color-bg-overlay-strong: rgba(255, 255, 255, 0.08);
+
+  /* Text */
+  --color-text-base: #333333;
+  --color-text-soft: #4f5f57;
+  --color-text-muted: #5f7368;
+  --color-text-green: #0d3326;
+  --color-text-green-hover: #0a271d;
+  --color-text-inverse: #ffffff;
+
+  /* Borders */
+  --color-border-base: #eaeaea;
+  --color-border-soft: #e6ece8;
+  --color-border-subtle: #dce7e0;
+  --color-border-hover: rgba(244, 140, 54, 0.18);
+  --color-border-hover-strong: rgba(244, 140, 54, 0.22);
+  --color-border-inverse: rgba(255, 255, 255, 0.22);
+  --color-border-inverse-soft: rgba(255, 255, 255, 0.14);
+
+  /* Effects */
+  --shadow-card: 0 8px 20px rgba(0, 0, 0, 0.08);
+  --shadow-card-soft: 0 10px 24px rgba(18, 50, 36, 0.05);
+  --shadow-elevated: 0 14px 28px rgba(18, 50, 36, 0.12);
+  --shadow-elevated-soft: 0 12px 24px rgba(18, 50, 36, 0.1);
+  --shadow-header: 0 8px 0 rgba(5, 70, 48, 0.4);
+  --shadow-hover-outline: 0 4px 10px rgba(7, 26, 18, 0.1);
+  --shadow-text: 0 6px 16px rgba(0, 0, 0, 0.28);
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(
+    to right,
+    rgba(15, 36, 25, 1) 0%,
+    rgba(15, 36, 25, 0.7) 45%,
+    rgba(15, 36, 25, 0.08) 100%
+  );
+  --gradient-hero-mobile: linear-gradient(
+    to bottom,
+    rgba(15, 36, 25, 0.78) 0%,
+    rgba(15, 36, 25, 0.58) 100%
+  );
+  --gradient-card-warm: linear-gradient(180deg, #fffdfa 0%, #fff7ef 100%);
+  --gradient-card-cool: linear-gradient(180deg, #fbfdfc 0%, #f2f8f4 100%);
+  --gradient-accent-orange: linear-gradient(180deg, #f4a25c 0%, #f48c36 100%);
+  --gradient-accent-green: linear-gradient(180deg, #4f8a69 0%, #20583b 100%);
+
+  /* Motion */
+  --duration-fast: 0.2s;
+  --duration-base: 0.3s;
+  --easing-base: ease;
+  --hover-lift-strong: -5px;
+  --hover-lift-soft: -4px;
+  --hover-dim-opacity: 0.45;
+  --hover-dim-saturate: 0.8;
+  --hover-image-scale: 1.05;
+  --hover-icon-scale: 1.08;
+
+  /* Shape */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+  --radius-pill: 999px;
+  --radius-brand: 0 20px 0 20px;
+
+  /* Layout */
+  --container-max: 1200px;
+  --container-padding: 12px;
+  --header-logo-height: 76px;
+  --header-gov-width: 76px;
+  --header-mobile-min-height: 84px;
+  --hero-min-height: calc(100svh - 90px);
+  --hero-min-height-desktop: 500px;
+  --hero-parallax-offset: 0px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+  --space-10: 56px;
+}

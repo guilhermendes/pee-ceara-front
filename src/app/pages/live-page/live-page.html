@@ -1,0 +1,20 @@
+<app-page-hero titulo="Lives"
+  descricao="Acompanhe as transmissões ao vivo, eventos e discussões em tempo real relacionados ao plano. Fique por dentro das novidades e participe das conversas.">
+</app-page-hero>
+
+<app-breadcrumb [items]="breadcrumbData"></app-breadcrumb>
+
+<section class="info-container">
+  <div class="container">
+    <div class="destaques-grid">
+      @for (video of videoCards; track video.videoUrl) {
+      <app-card actionType="button" [imgSrc]="video.image" [titulo]="video.title" [descricao]="video.description"
+        nomeBotao="Assistir" iconeMaterial="play_circle" (cardActivated)="openVideo(video)" />
+      }
+    </div>
+  </div>
+</section>
+
+@if (activeModalContent; as modalContent) {
+<app-modal [visible]="true" [content]="modalContent" (closeRequested)="closeVideo()" />
+}

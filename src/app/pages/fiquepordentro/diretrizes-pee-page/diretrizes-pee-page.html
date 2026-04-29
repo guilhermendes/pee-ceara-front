@@ -1,0 +1,29 @@
+<app-page-hero titulo="Diretrizes PEE"
+  descricao="Princípios orientadores para a formulação, coordenação e acompanhamento das políticas educacionais.">
+</app-page-hero>
+
+
+<app-breadcrumb [items]="breadcrumbData"></app-breadcrumb>
+
+<section class="info-container">
+  <div class="container">
+    <div class="info-secao">
+      <h2>Elaboração do Novo Plano Estadual de Educação</h2>
+      <p>
+        As diretrizes do Plano Estadual de Educação orientam a articulação entre planejamento, execução, monitoramento e
+        garantia de direitos no âmbito das políticas públicas educacionais.
+      </p>
+
+      <ol class="numbered-card-list">
+        @for (diretriz of diretrizes; track diretriz.id) {
+        <li class="numbered-card-item">
+          <article class="numbered-card">
+            <span class="numbered-card-index">{{ diretriz.id }}</span>
+            <p>{{ diretriz.descricao }}</p>
+          </article>
+        </li>
+        }
+      </ol>
+    </div>
+  </div>
+</section>

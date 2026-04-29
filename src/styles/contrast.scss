@@ -1,0 +1,311 @@
+body.alto-contraste {
+  background-color: #000;
+  color: #fff;
+
+  a,
+  button,
+  input,
+  textarea,
+  select {
+    color: #fff;
+  }
+
+  img {
+    filter: grayscale(100%) contrast(115%);
+  }
+
+  :focus-visible {
+    outline-color: rgba(255, 255, 255, 0.8);
+  }
+
+  header,
+  footer,
+  .breadcrumb-section,
+  .info-secao,
+  .info-secao--flow,
+  .info-secao--cards,
+  .data-table-wrap--section,
+  .data-table,
+  .app-modal__panel,
+  .app-modal__header,
+  .app-modal__body--media,
+  .app-modal__iframe,
+  .app-modal__document {
+    color: #fff;
+    background: #000;
+  }
+
+  header {
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18);
+  }
+
+  footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .logo-container {
+    background-color: #fff;
+    box-shadow: none;
+  }
+
+  .menu-toggle,
+  .btn-acao,
+  .btn-acao:hover,
+  .btn-acao:focus-visible,
+  .btn-acao-hero,
+  .btn-acao-hero:hover,
+  .btn-acao-hero:focus-visible,
+  .barra-acessibilidade__botao,
+  .header-acoes .btn-header-acao,
+  .footer-acoes .btn-acao,
+  .footer-acoes .btn-acao-secundaria,
+  nav.menu-principal .menu-opiniao-link,
+  nav.menu-principal .menu-opiniao-link:hover,
+  nav.menu-principal .menu-opiniao-link:focus-visible,
+  .card-cta,
+  .card-cta:hover,
+  .card-cta:focus-visible,
+  .card-cta-link,
+  .card-cta-link:hover,
+  .card-cta-link:focus-visible,
+  .card:hover .card-cta,
+  .card:focus-visible .card-cta,
+  .card:hover .card-cta-link,
+  .card:focus-visible .card-cta-link,
+  .app-modal__close,
+  .app-modal__close:hover,
+  .app-modal__close:focus-visible {
+    border-color: rgba(255, 255, 255, 0.65);
+    background: #111;
+    color: #fff;
+  }
+
+  nav.menu-principal,
+  .menu-toggle:hover,
+  .menu-toggle:focus-visible,
+  .barra-acessibilidade__botao:hover,
+  .barra-acessibilidade__botao:focus-visible,
+  .footer-nav a:hover,
+  .footer-nav a:focus-visible,
+  .footer-acoes .btn-acao:hover,
+  .footer-acoes .btn-acao:focus-visible,
+  .footer-acoes .btn-acao-secundaria:hover,
+  .footer-acoes .btn-acao-secundaria:focus-visible,
+  .breadcrumb,
+  .app-modal,
+  .app-modal__close:hover,
+  .app-modal__close:focus-visible {
+    background-color: #1a1a1a;
+  }
+
+  nav.menu-principal {
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .breadcrumb-section,
+  .info-secao,
+  .info-secao--flow,
+  .info-secao--cards,
+  .data-table-wrap,
+  .data-table-wrap--section,
+  .stacked-list,
+  .stacked-list li,
+  .numbered-card,
+  .app-modal__panel,
+  .app-modal__header,
+  .app-modal__iframe,
+  .app-modal__document {
+    border-color: rgba(255, 255, 255, 0.16);
+    box-shadow: none;
+  }
+
+  .breadcrumb,
+  .card,
+  .card:hover,
+  .card:focus-visible,
+  .card:not(.card--secondary),
+  .card:not(.card--secondary):hover,
+  .card:not(.card--secondary):focus-visible,
+  .card--secondary,
+  .card--secondary:hover,
+  .card--secondary:focus-visible,
+  .card--flow,
+  .card--featured,
+  .card-textual,
+  .numbered-card,
+  .media-cta-card,
+  .live-kicker,
+  .speaker-card-label {
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: none;
+    background: linear-gradient(180deg, #0f0f0f 0%, #1a1a1a 100%);
+  }
+
+  .breadcrumb {
+    background: #fff;
+    border-color: rgba(255, 255, 255, 0.28);
+  }
+
+  .breadcrumb,
+  .hero-conteudo,
+  .hero-conteudo h1,
+  .hero-conteudo p,
+  .info-secao,
+  .info-secao h2,
+  .info-secao p,
+  .card-title,
+  .card-description,
+  .card:hover .card-title,
+  .card:focus-visible .card-title,
+  .card:not(.card--secondary):hover .card-title,
+  .card:not(.card--secondary):focus-visible .card-title,
+  .card--secondary .etapa-label,
+  .card--secondary:hover .etapa-label,
+  .card--secondary:focus-visible .etapa-label,
+  .card--secondary .etapa-titulo,
+  .card--secondary:hover .etapa-titulo,
+  .card--secondary:focus-visible .etapa-titulo,
+  .card--secondary p,
+  .card__title,
+  .card-titulo-icone,
+  .media-cta-content strong,
+  .media-cta-content span,
+  .speaker-card h3,
+  .speaker-card p,
+  .table-note,
+  .numbered-card p,
+  .app-modal__title,
+  .app-modal__description,
+  .app-modal__text p,
+  .app-modal__fallback,
+  .app-modal__fallback a {
+    color: #fff;
+  }
+
+  .breadcrumb,
+  .breadcrumb a,
+  .breadcrumb span,
+  .breadcrumb span[aria-current='page'] {
+    color: #000;
+  }
+
+  .footer-eyebrow,
+  .footer-descricao {
+    color: rgba(255, 255, 255, 0.84);
+  }
+
+  .footer-logo::after,
+  .footer-nav a::before,
+  nav.menu-principal :is(a, button)::after,
+  .card:not(.card--secondary) .card-title::after,
+  .card--secondary .etapa-titulo::after,
+  .info-secao h2,
+  .flow-card-stack::after {
+    background-color: #fff;
+  }
+
+  .info-secao h2 {
+    border-bottom-color: #fff;
+  }
+
+  .card-footer,
+  .card--secondary .card-footer,
+  .card:not(.card--secondary) .card-footer,
+  .app-modal__header {
+    border-top-color: rgba(255, 255, 255, 0.16);
+    border-bottom-color: rgba(255, 255, 255, 0.16);
+  }
+
+  .hero::before {
+    filter: grayscale(100%) contrast(115%);
+  }
+
+  .hero::after {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.82) 0%, rgba(32, 32, 32, 0.6) 100%);
+  }
+
+  .hero-interno::after {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(26, 26, 26, 0.68) 100%);
+  }
+
+  .card img,
+  .card:hover img,
+  .card:focus-visible img,
+  .card-media,
+  .card:hover .card-media::after,
+  .card:focus-visible .card-media::after {
+    filter: grayscale(100%) contrast(115%);
+  }
+
+  .card__icon--leading,
+  .card-titulo-simbolo,
+  .data-table-icon,
+  .media-cta-icon,
+  .media-cta-arrow {
+    color: #fff;
+  }
+
+  .flow-card-stack::after,
+  .numbered-card-index {
+    color: #000;
+    background: #fff;
+  }
+
+  .card--success,
+  .card--warning,
+  .card--secondary,
+  .card--featured,
+  .card-textual,
+  .numbered-card,
+  .data-table--schedule caption,
+  .data-table--modal caption,
+  .stacked-list li:first-child {
+    background: linear-gradient(180deg, #101010 0%, #222 100%);
+    color: #fff;
+  }
+
+  .card--success .card__header,
+  .card--warning .card__header,
+  .data-table--schedule thead th,
+  .data-table--modal thead th,
+  .data-table--modal .data-table-cell--topic {
+    background: #111;
+    color: #fff;
+  }
+
+  .data-table--schedule,
+  .data-table--timeline,
+  .data-table--modal,
+  .data-table--schedule tbody td:nth-child(2),
+  .data-table--schedule tbody td:nth-child(3),
+  .data-table--schedule tbody td:nth-child(4),
+  .data-table--timeline tbody td:nth-child(3) {
+    color: #fff;
+  }
+
+  .data-table--schedule th,
+  .data-table--schedule td,
+  .data-table--modal th,
+  .data-table--modal td,
+  .stacked-list li {
+    border-color: rgba(255, 255, 255, 0.16);
+  }
+
+  .data-table--schedule tbody tr:nth-child(odd) td,
+  .data-table--schedule tbody tr:nth-child(even) td,
+  .data-table--modal tbody tr:nth-child(odd) td,
+  .data-table--modal tbody tr:nth-child(even) td {
+    background: #0f0f0f;
+  }
+
+  .data-table--modal ul,
+  .table-note {
+    color: #fff;
+  }
+
+  .live-kicker,
+  .speaker-card-label {
+    color: #fff;
+  }
+}

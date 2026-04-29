@@ -1,0 +1,12 @@
+﻿:host {
+  .card-resultado:hover .card-cta,
+  .card-resultado:focus-visible .card-cta {
+    background-color: rgba(244, 140, 54, 0.14);
+    color: var(--color-brand-orange-strong);
+  }
+}
+
+.card-cta-icone::before {
+  content: 'arrow_forward';
+  font-family: 'Material Symbols Outlined';
+}

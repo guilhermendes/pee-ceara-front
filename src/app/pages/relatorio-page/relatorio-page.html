@@ -1,0 +1,21 @@
+<app-page-hero titulo="Relatório"
+  descricao="Acompanhe relatórios e indicadores sobre o andamento do Plano Estadual de Educação no Ceará.">
+</app-page-hero>
+
+<app-breadcrumb [items]="breadcrumbData"></app-breadcrumb>
+
+<section class="info-container">
+  <div class="container">
+    <div class="destaques-grid">
+      @for (report of reportCards; track report.pdfUrl) {
+      <app-card actionType="button" imgSrc="relatorios.jpg" [titulo]="report.title" [descricao]="report.description"
+        nomeBotao="Acessar" iconeMaterial="picture_as_pdf" (cardActivated)="openReport(report)">
+      </app-card>
+      }
+    </div>
+  </div>
+</section>
+
+@if (activeModalContent; as modalContent) {
+<app-modal [visible]="true" [content]="modalContent" (closeRequested)="closeReport()"></app-modal>
+}
