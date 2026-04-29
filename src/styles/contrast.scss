@@ -200,12 +200,12 @@ body.alto-contraste {
   nav.menu-principal :is(a, button)::after,
   .card:not(.card--secondary) .card-title::after,
   .card--secondary .etapa-titulo::after,
-  .info-secao h2,
   .flow-card-stack::after {
     background-color: #fff;
   }
 
   .info-secao h2 {
+    background: transparent;
     border-bottom-color: #fff;
   }
 
